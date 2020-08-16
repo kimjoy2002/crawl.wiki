@@ -15,7 +15,11 @@
   * [호문쿨루스(신규)](https://github.com/kimjoy2002/crawl/wiki/homunculus)
   * [펄드라코니언(신규)](https://github.com/kimjoy2002/crawl/wiki/pearldraconion)
 * [직업들](https://github.com/kimjoy2002/crawl/wiki/jobs)
+  * 추적자(복구)
+  * 용해의 기사(신규)
+  * 신비전사(신규)
   * [캐러밴(신규)](https://github.com/kimjoy2002/crawl/wiki/caravan)
+  * 수집가(신규)
 * 신
   * [파켈라스(리워크)](https://github.com/kimjoy2002/crawl/wiki/pakellas)
   * [지바(리워크)](https://github.com/kimjoy2002/crawl/wiki/jiyva)
