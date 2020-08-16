@@ -4,19 +4,19 @@
 자잘한 버프, 너프만 있는건 체인지로그만으로 알아볼 수 있으니 굳이 적을필요 없음
 
 * 종족
-  * 쌍두오우거(신규)
-  * 맨티스(신규) 
-  * 천사(신규)
-  * 라바오크(복구)
-  * 지니(복구)
-  * 레서리치(신규)  
-  * 게(신규)
-  * 히드라(신규)
-  * 호문쿨루스(신규)
-  * 펄드라코니언(신규)
-* 직업들
+  * [쌍두오우거(신규)](https://github.com/kimjoy2002/crawl/wiki/two_headed_ogre)
+  * [맨티스(신규)](https://github.com/kimjoy2002/crawl/wiki/mantis)
+  * [천사(신규)](https://github.com/kimjoy2002/crawl/wiki/angel)
+  * [라바오크(복구)](https://github.com/kimjoy2002/crawl/wiki/lavaorc)
+  * [지니(복구)](https://github.com/kimjoy2002/crawl/wiki/djinni)
+  * [레서리치(신규)](https://github.com/kimjoy2002/crawl/wiki/lesserlich) 
+  * [게(신규)](https://github.com/kimjoy2002/crawl/wiki/crustacean)
+  * [히드라(신규)](https://github.com/kimjoy2002/crawl/wiki/hydra)
+  * [호문쿨루스(신규)](https://github.com/kimjoy2002/crawl/wiki/homunculus)
+  * [펄드라코니언(신규)](https://github.com/kimjoy2002/crawl/wiki/pearldraconion)
+* [직업들](https://github.com/kimjoy2002/crawl/wiki/jobs)
 * 신
-  * 파켈라스(리워크)
-  * 지바(리워크)
-  * 위대한 뱀(신규)
-* 마법들
+  * [파켈라스(리워크)](https://github.com/kimjoy2002/crawl/wiki/pakellas)
+  * [지바(리워크)](https://github.com/kimjoy2002/crawl/wiki/jiyva)
+  * [위대한 뱀(신규)](https://github.com/kimjoy2002/crawl/wiki/the_great_wyrm)
+* [마법들](https://github.com/kimjoy2002/crawl/wiki/magics)
