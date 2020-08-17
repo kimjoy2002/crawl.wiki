@@ -15,6 +15,7 @@
   * [히드라(신규)](https://github.com/kimjoy2002/crawl/wiki/hydra)
   * [호문쿨루스(신규)](https://github.com/kimjoy2002/crawl/wiki/homunculus)
   * [펄드라코니언(신규)](https://github.com/kimjoy2002/crawl/wiki/pearldraconion)
+  * [멜리아이(신규)](https://github.com/kimjoy2002/crawl/wiki/meliai)
 * [직업들](https://github.com/kimjoy2002/crawl/wiki/jobs)
   * 추적자(복구)
   * 용해의 기사(신규)
