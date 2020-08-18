@@ -363,3 +363,7 @@ HP | HD  | MR | AC | EV | 크기 | 서식 | 지능 | 공격 | 특수 |
 **타인 가속** | **권능** | 다른 아군 몹을 가속시켜준다.
 **타인 치유** | **권능** | 다른 아군 몹의 HP를 회복시켜준다.
 **소치유** | **권능** | 자신의 HP를 회복한다. 위기 상황에서만 사용.
+
+
+## 개발 과정
+https://github.com/kimjoy2002/crawl/issues/243 , https://github.com/kimjoy2002/crawl/pull/315, https://github.com/kimjoy2002/crawl/issues/317
