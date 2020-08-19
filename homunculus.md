@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/kimjoy2002/crawl/master/crawl-ref/source/rltiles/player/base/homunculus.png)
 > The Homunculus are 'created beings'. From any origin, they all have bodies that
 span between life and artificial construct.<br>
-> 호문쿨루스는 생명을 모방하도록 마법으로 '만들어진 존재'들이다. 그들의 몸은 진정한 생명과 인공적인 피조물 사이에 놓여 있다.
+> 호문쿨루스는 생명을 모방하여 마법으로 '만들어진 존재'들이다. 그들의 몸은 진정한 생명과 인공적인 피조물 사이에 있다.
 
 기본 능력치 | Str 9, Int 9, Dex 7
 -- | --
