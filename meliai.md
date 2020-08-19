@@ -1,4 +1,8 @@
-멜리아이
+### 멜리아이(Meliai)
+![](https://user-images.githubusercontent.com/63277765/90350423-13bbe600-e078-11ea-8a0b-399e7e2a1bd2.png)
+> Small hybrids of human and bee with a sharp stinger. Their buzzing wings move very fast, but require lots of calorie. Due to their instinct to serve higher beings(like a queen of hive), they are naturally faithful.<br>
+> 날카로운 독침을 지닌 사람과 벌의 혼종. 작은 체구를 지녔고, 붕붕거리는 날개로 아주 빠르게 움직이지만 그만큼 많은 열량을 필요로 한다. 보다 높은 존재(벌집의 여왕 역할을 하는)를 섬기려는 본성 때문에, 이들은 태생적으로 독실한 신도이다.
+
 기본 능력치 | Str 8, Int 7, Dex 9
 -- | --
 레벨보너스 | 20% 적은 HP, 보통 MP<br /> 5레벨마다 무작위 능력치 1 상승<br /> 레벨 당 마법 저항력 3 상승
@@ -25,6 +29,8 @@
     - 큰 방패 착용불가
     - 크기에 따른 EV 보너스
   - 태생적으로 독실함 (+faith, 신앙목걸이와 동일한 효과. 목걸이와 중첩되지는 않음.)
+    - 신앙 수급량 +25%, 선물 하사/징벌의 빈도가 25%만큼 빨라짐
+    - 루의 경우 희생 제공의 빈도가 빨라짐
   - 독에 취약함
   - 다리가 없음
   - 영구적인 비행 상태
