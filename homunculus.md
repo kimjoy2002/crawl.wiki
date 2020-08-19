@@ -1,6 +1,9 @@
+## 호문쿨루스 Houmnculus
+![](https://raw.githubusercontent.com/kimjoy2002/crawl/master/crawl-ref/source/rltiles/player/base/homunculus.png)
+> The Homunculus are 'created beings'. From any origin, they all have bodies that
+span between life and artificial construct.<br>
+> 호문쿨루스는 '만들어진 존재'들이다. 어떻게 만들어졌는지는 조금씩 다르지만, 그들의 몸은 진정한 생명과 인공적인 피조물 사이에 놓여 있다.
 
-
-호문쿨루스
 기본 능력치 | Str 9, Int 9, Dex 7
 -- | --
 레벨보너스 | 보통 HP, 10% 많은 MP, 경험치 -1<br /> 4레벨마다 지능 능력치 1 상승<br /> 레벨 당 마법 저항력 4 상승
