@@ -20,6 +20,17 @@ other infusions which target has.<br>
 <br>
 
 ## 권능
+> Followers of the Wyrm will receive beneficial potions, after a combat against
+magically enchanted foes. These potions have a same effects as foes were once
+had, extracted from corpses of foes. The Alcemist who travels for the wisdom,
+will learn about unique essences of alchemy. Each essences are drinkable, made
+by transmuting a potion or other essence, and cause useful effects when infused.
+<br>
+> 위대한 뱀을 따르는 자들에겐 적의 시신에 깃든 이로운 마법이 물약의 형태로 변성되어 주어질 것이다. 뱀의 가르침에 따라, 연금술사들은 스스로 지혜를 찾아 떠돌아야 하며, 그 과정에서 연금술의 정수를 배우게 된다. 정수는 물약처럼 마실 수 있으며, 물약이나 다른 정수를 변성시켜 만들 수 있다. 또한 정수를 주입시켜 유용한 작용을 일으킬 수도 있다.
+* 위대한 뱀의 신앙은 **탐험**을 통해 얻을 수 있습니다.
+* **미라**, **리치**는 물약을 마실 수 없으므로 위대한 뱀을 신앙할 수 없습니다.
+  * 같은 이유로 네크로뮤테이션을 시전하면 파문당합니다.
+
 ### 0성: 질료(Hyle)
 * **이로운 효과에 걸린 채로 죽은 적의 시체로부터 물약 획득 :** DISPELLABLE 효과를 받는 적이 시체를 남기면서 죽었다면, 해당 효과를 지닌 물약 생성합니다. 위대한 뱀 신도만이 얻을 수 있는 고유한 물약이 생성될 수 있습니다.
   * **해당되는 효과:** 힘, 민첩, 가속, 투명화, 저항, **신속, 재생, 오조쿠브의 갑옷, 레펠 미사일, 디플렉트 미사일**.
