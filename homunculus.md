@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/kimjoy2002/crawl/master/crawl-ref/source/rltiles/player/base/homunculus.png)
 > The Homunculus are 'created beings'. From any origin, they all have bodies that
 span between life and artificial construct.<br>
-> 호문쿨루스는 '만들어진 존재'들이다. 어떻게 만들어졌는지는 조금씩 다르지만, 그들의 몸은 진정한 생명과 인공적인 피조물 사이에 놓여 있다.
+> 호문쿨루스는 '만들어진 존재'들이다. 그 기원은 조금씩 다르지만, 그들의 몸은 진정한 생명과 인공적인 피조물 사이에 놓여 있다.
 
 기본 능력치 | Str 9, Int 9, Dex 7
 -- | --
@@ -29,13 +29,15 @@ span between life and artificial construct.<br>
   - 돌연변이를 받는 대신 능력치가 감소된다.
   - 마법을 통해 인공적으로 만들어진 탓에, 자연스러운 생명체가 아니므로 진, 이레데렘눌, 페다스 마다쉬, 베오그, 트로그 신앙 불가.
   - 14레벨이 되면 적응 또는 개화를 선택할 수 있다.
-  - 개화
+  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/blossom.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **개화 Blossom**
     - 단검~비무장+0, 기도술+1
     - 돌연변이를 정상적으로 받게 됨
     - 베오그, 트로그를 제외한 모든 신앙 제한이 없어짐
+    - 근접공격으로 불안정함을 줄일 때 주는 피해가 2배로 증가
     - 체력 재생 1
-  - 적응
+  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/adaption.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **적응 Adaption**
     - 주문시전+3, 변이술-2, 기도술-2
+    - 근접공격으로 불안정함을 줄일 때 MP 1 회복
     - 마나 재생 2, 명석함 1
     - 피의 승화, 죽음의 문턱, 재생, 변신이 불가능해짐
 
