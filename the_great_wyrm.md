@@ -93,6 +93,12 @@ by transmuting a potion or other essence, and cause useful effects when infused.
 <br>
 
 ## 징벌
+> The Great Wyrm is wise deity, but also an elder deity with menacing fangs.
+The Wyrm-of-World will bites those who abandon their travel. They will be
+Extracted health or magic immediately, Slowed, Paralysed, and sometimes
+being forced to waste potions, not only to drink but also to evaporate.<br>
+> 위대한 뱀은 현명한 신격이지만, 동시에 오랫동안 위협적인 독니를 품어온 신격이기도 하다. '세계의 뱀'으로서, 위대한 뱀은 지혜를 찾아 떠돌기를 포기한 자들을 물어뜯을 것이다. 그들은 체력이나 마력이 순식간에 뽑혀나가고, 느려지고, 마비되며, 때로는 물약을 낭비하게 될 것이다. 설령 그것이 마시는 게 아니라 증산시키려 쓴 것이라도 말이다.
+
 * 체력 또는 마력 25% 감소
 * 저항불가 감속, 마비
 * 물약을 마시거나 증산시킬 때 33% 확률로 낭비됨
