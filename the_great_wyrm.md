@@ -49,7 +49,7 @@ other infusions which target has.<br>
 * ![wyrm_citrinitas](https://user-images.githubusercontent.com/63277765/88572459-22ffd300-d07a-11ea-8a26-0652f72d4879.png) **치트리니타스 Chitrinitas:** 2-3 신앙, 다량의 만복도, 그리고 물약 한 병 또는 다른 정수 한 병을 소모하여, 증폭의 정수 '치트리니타스'로 변성시킵니다.
   * ![i-citrinitas](https://user-images.githubusercontent.com/63277765/88572642-740fc700-d07a-11ea-80d3-c8a4e45c48f0.png) 마시면 잠시동안 신앙에 비례하여 명중률과 스펠파워 증가를 받습니다.
   * **증산**시킨 결과가 따로 정해져 있지는 않습니다.
-  * **주입**하면 대상에게 신앙에 비례한 명중률과 스펠파워 증가 효과를 걸어줍니다. 아군이나 디스코드 걸린 몹에게 써줍시다.
+  * **주입**하면 대상에게 신앙에 비례한 명중률과 스펠파워 증가 효과를 걸어줍니다. 필요에 따라(디스코드 등) 적에게도 주입할 수 있습니다.
 
 <br>
 
