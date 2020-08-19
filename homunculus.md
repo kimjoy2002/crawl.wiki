@@ -29,15 +29,13 @@ span between life and artificial construct.<br>
   - 돌연변이를 받는 대신 능력치가 감소된다.
   - 마법을 통해 인공적으로 만들어진 탓에, 자연스러운 생명체가 아니므로 진, 이레데렘눌, 페다스 마다쉬, 베오그, 트로그 신앙 불가.
   - 14레벨이 되면 적응 또는 개화를 선택할 수 있다.
-  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/blossom.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **개화 Blossom**
-    - _마침내 진정한 생명으로 거듭난다._
+  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/blossom.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **개화 Blossom** - **_마침내 진정한 생명으로 거듭난다._**
     - 단검~비무장+0, 기도술+1
     - 돌연변이를 정상적으로 받게 됨
     - 베오그, 트로그를 제외한 모든 신앙 제한이 없어짐
     - 근접 공격으로 불안정함을 줄일 때 주는 피해가 2배로 증가
     - 체력 재생 1
-  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/adaption.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **적응 Adaption**
-    - _생명이기를 관두고 던전에 적응한다._
+  - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/adaption.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **적응 Adaption** - **_생명이기를 관두고 던전에 적응한다._**
     - 주문시전+3, 변이술-2, 기도술-2
     - 근접 공격으로 불안정함을 줄일 때 MP 1 회복
     - 마나 재생 2, 명석함 1
