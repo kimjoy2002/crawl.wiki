@@ -26,4 +26,5 @@
   * [파켈라스(리워크)](https://github.com/kimjoy2002/crawl/wiki/pakellas)
   * [지바(리워크)](https://github.com/kimjoy2002/crawl/wiki/jiyva)
   * [위대한 뱀(신규)](https://github.com/kimjoy2002/crawl/wiki/the_great_wyrm)
+  * [이머스 테하(신규)](https://github.com/kimjoy2002/crawl/wiki/imus_thea)
 * [마법들](https://github.com/kimjoy2002/crawl/wiki/magics)
