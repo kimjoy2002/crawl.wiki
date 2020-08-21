@@ -47,7 +47,8 @@ prism, and able to shatter themselves to duplicate themselves.
 <br>
 
 ### 3성: 분광성의(Prismatic)
-* ![](https://user-images.githubusercontent.com/63277765/90541395-84204f80-e1bd-11ea-98ad-7bac87169f28.png) ![](https://user-images.githubusercontent.com/63277765/90541806-23454700-e1be-11ea-9c4d-3001879551ec.gif) **분광성 프리즘 Prismatic Prism:** 2-3 신앙, 4MP 소모, 기도술 기반. 시야 내 4칸 안의 원하는 위치에 분광성 프리즘을 생성합니다. 프리즘은 3턴 후 사라지지만 , 그때까지 매 턴마다 주변 2칸 안의 적들을 아무런 피해 없이 실명시킵니다.
+![](https://user-images.githubusercontent.com/63277765/90541395-84204f80-e1bd-11ea-98ad-7bac87169f28.png) ![](https://user-images.githubusercontent.com/63277765/90541806-23454700-e1be-11ea-9c4d-3001879551ec.gif) **분광성 프리즘 Prismatic Prism:** 2-3 신앙, 4MP 소모, 기도술 기반.<br>
+시야 내 4칸 안의 원하는 위치에 분광성 프리즘을 생성합니다. 프리즘은 3턴 후 사라지지만 , 그때까지 매 턴마다 주변 2칸 안의 적들을 아무런 피해 없이 실명시킵니다.
 
 <br>
 
@@ -56,8 +57,9 @@ prism, and able to shatter themselves to duplicate themselves.
 
 <br>
 
-### 5성: 거울 속의 (종족)
-* ![](https://user-images.githubusercontent.com/63277765/90541392-8387b900-e1bd-11ea-8bd2-fa5f87fbed38.png) **조각내기 Fragmentation:** 5-7 신앙, 6MP 소모, 기도술 기반. **현재 체력의 절반&&을 소모, 기도술과 신앙에 비례하여 지속시간이 길어지는 플레이어의 **거울상**을 하나 소환합니다. 거울상의 체력은 플레이어가 소모한 체력(=발동하는 순간 현재 체력의 절반)을 지닌 채로, 플레이어의 장비와 주문 및 상태이상(헤이스트, ** 죽음의 문턱** 등 을 대부분 동일하게 받습니다. 여럿으로 조각낼수록 플레이어의 화력이 엄청나게 강해집니다!
+### 5성: 거울 속의 _종족_(_species_ In the Mirror)
+![](https://user-images.githubusercontent.com/63277765/90541392-8387b900-e1bd-11ea-8bd2-fa5f87fbed38.png) **분산 Fragmentation:** 5-7 신앙, 6MP, **현재 체력의 절반** 소모, 기도술 기반.<br>
+기도술과 신앙에 비례하여 지속시간이 길어지는 플레이어의 **거울상**을 하나 소환합니다. 거울상의 체력은 플레이어가 소모한 체력(=발동하는 순간 현재 체력의 절반)을 지닌 채로, 플레이어의 장비와 주문 및 상태이상(헤이스트, ** 죽음의 문턱** 등 을 대부분 동일하게 받습니다. 여럿으로 조각낼수록 플레이어의 화력이 엄청나게 강해집니다!
 
 <br>
 
