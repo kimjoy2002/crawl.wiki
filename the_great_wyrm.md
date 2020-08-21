@@ -93,6 +93,9 @@ by transmuting a potion or other essence, and cause useful effects when infused.
 <br>
 
 ## 징벌
+> _"You cannot rip your cycle of Wisdom!"<br>_
+> _"너는 네 스스로의 지혜의 순환을 찢어버릴 수 없다!."_
+
 > The Great Wyrm is wise deity, but also an elder deity with menacing fangs.
 The Wyrm-of-World will bites those who abandon their travel. They will be
 Extracted health or magic immediately, Slowed, Paralysed, and sometimes
