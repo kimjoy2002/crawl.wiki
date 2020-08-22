@@ -9,11 +9,19 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/fire/ring_of_flames.png?raw=true) **불꽃의 고리(Ring of Flames)**|
 |:--|
-|범위 안에 들어온 몹에게 **내면의 불꽃**(0.25 사양) 부여|
+|범위 안에 들어온 몹에게 **내면의 불꽃** 부여|
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/translocation/apportation.png?raw=true) **수집(Apportation)**|
+|:--|
+|**시체**를 끌어올 수 있음|
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/translocation/gravitas.png?raw=true) **겔의 위압(Gell's Gravitas)**|
 |:--|
 |끌어당겨진 몹들을 1턴간 **고정**(pinned)시킴|
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/ice/ozocubus_refrigeration.png?raw=true) **오조쿠브의 냉각(Ozocubus Refrigeration)**|
+|:--|
+|고기가 **상하지 않게 보존**해주는 효과 추가|
 
 <br>
 
@@ -70,15 +78,6 @@
 |물약|물|중독|약화|변이|치료,<b><br>상처 치유|광폭화|경험, 마력|그외|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**구름**|증기|독|악취|변이|치유![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/effect/cloud_heal2.png?raw=true)|화염/랜덤|화염/냉기/<br>독/부패|화염/악취/냉기/<br>독/연기/증기|
-
-<br>
-
-|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/earth/stoneskin.png?raw=true) **돌의 피부(Stoneskin)**|
-|:--|
-|Geomancy, War Chants, Transfigurations|
-|2레벨 대지/변이|
-|**(스펠파워x5)/100 만큼 AC 증가**<br>**지속시간**: 10 + random2(스펠파워) + random2(스펠파워), 최대 50턴|
-|오조쿠브의 갑옷, 시고투비의 포옹, 대부분의 변신 주문들과 중첩 불가<br>(**짐승적 부속지, 칼날 손, 석상의 형상은 중첩 가능**)|
 
 <br>
 
@@ -159,7 +158,6 @@
 |근접공격할 때마다 MP를 소모하여 **부채꼴 범위의 화염 폭발** 발생<br>소모되는 MP량은 **공격 속도와 최대 MP**에 따라 결정됨<br>폭발 피해량은 **근접공격 피해량**에 따라 결정됨<br>**지속시간**: 8 + roll_dice(2, 스펠파워), 최대 100턴|
 |효과가 끝나거나, MP가 소진되면 30-50턴간 **과열**(Overheat)되어 **MP 재생 불가**<br>라바 오크가 시전하면 즉시 온도를 최대치로 높임|
 
-
 <br>
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/summoning/summon_elemental.png?raw=true) **원소 소환(Summon Elemental)**|
@@ -167,7 +165,15 @@
 |(책)|
 |6레벨 소환/변이|
 |지정한 위치의 환경에 따라 화염/냉기/대기/대지 정령 소환<br>**지속시간**: min(2 + (random2(스펠파워) / 5), 6)|
-|대기 정령은 Vortex 주문 탓에 밸런스 상 소환 확률이 다소 낮음|
+|대기 정령은 Vortex 주문 탓에 밸런스 상 소환 확률이 약간 낮음|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/haste.png?raw=true) **가속(Haste)**|
+|:--|
+|Enchantments|
+|7레벨 부여|
+|잠시동안 행동속도가 **33% 빨라짐**<br>**지속시간**: 40 + stepdown(스펠파워 * BASELINE_DELAY, 70)<br>효과가 끝나기 전에 시전해도 최대 **40턴까지만 연장 가능**|
 
 <br>
 
