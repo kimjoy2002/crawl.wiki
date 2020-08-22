@@ -5,16 +5,33 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/air/airstrike.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/effect/airstrike.png?raw=true) **선풍의 일격(Airstrike)**|
 |:--|
-|0.25 버전, 시각 효과 추가|
+|**시각 효과** 추가|
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/fire/ring_of_flames.png?raw=true) **불꽃의 고리(Ring of Flames)**|
+|:--|
+|범위 안에 들어온 몹에게 **내면의 불꽃**(0.25 사양) 부여|
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/translocation/gravitas.png?raw=true) **겔의 위압(Gell's Gravitas)**|
+|:--|
+|끌어당겨진 몹들을 1턴간 **고정**(pinned)시킴|
 
 <br>
 
-## 새로운 마법들
+## 복원, 추가된 마법들
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/earth/shrapnel.png?raw=true) **파편 장막(Shrapnel Curtain)**|
 |:--|
 |1레벨 대지/부여|
 |War Chants|
-|근접공격으로 피해를 입으면, 공격자에게 **물리 피해**를 가함<br>**피해량:** 2 + div_rand_round(스펠파워, 12), **AC** 적용<br>8 + roll_dice(2, 스펠파워)동안 지속, 최대 100턴|
+|근접공격으로 피해를 입으면, 공격자에게 **물리 피해**를 가함<br>**피해량:** 2 + div_rand_round(스펠파워, 12)<br>**지속시간**: 8 + roll_dice(2, 스펠파워), 최대 100턴|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/earth/stoneskin.png?raw=true) **돌의 피부(Stoneskin)**|
+|:--|
+|Geomancy, War Chants, Transfigurations|
+|2레벨 대지/변이|
+|**(스펠파워x5)/100 만큼 AC 증가**<br>**지속시간**: 10 + random2(스펠파워) + random2(스펠파워), 최대 50턴|
+|오조쿠브의 갑옷, 시고투비의 포옹, 대부분의 변신 주문들과 중첩 불가<br>(**짐승적 부속지, 칼날 손, 석상의 형상은 중첩 가능**)|
 
 <br>
 
@@ -31,7 +48,7 @@
 |:--|
 |4레벨 대기/부여|
 |Sky, War Chants|
-|**+rElec 획득**<br>10 + random2(스펠파워) 동안 지속, 최대 100턴|
+|**+rElec 획득**<br>**지속시간**: 10 + random2(스펠파워), 최대 100턴|
 
 <br>
 
@@ -60,5 +77,95 @@
 |:--|
 |Geomancy, War Chants, Transfigurations|
 |2레벨 대지/변이|
-|**(스펠파워x5)/100 만큼 AC 증가**<br>10 + random2(스펠파워) + random2(스펠파워) 동안 지속됨, 최대 50턴|
+|**(스펠파워x5)/100 만큼 AC 증가**<br>**지속시간**: 10 + random2(스펠파워) + random2(스펠파워), 최대 50턴|
 |오조쿠브의 갑옷, 시고투비의 포옹, 대부분의 변신 주문들과 중첩 불가<br>(**짐승적 부속지, 칼날 손, 석상의 형상은 중첩 가능**)|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/eringyas_rootspike.png?raw=true) **에링야의 뿌리송곳**|
+|:--|
+|Power, Memoirs of the virtuoso|
+|5레벨 독/파괴|
+|사거리 안의 몹 하나에게 **독(40%) + 물리(60%)** 피해<br>**피해량**: 9 + random2(3 + div_rand_round(스펠파워, 4))<br>**스마이트**, 스펠파워에 비례하여 사거리 증가(**3-6**)|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/poison_gland.png?raw=true) **독선(Poison Gland)**|
+|:--|
+|Enchantment, Memoirs of the virtuoso|
+|5레벨 독/부여|
+|근접공격 성공시 몹의 독 저항을 **하나씩 감쇄**시킴<br>**지속시간**: 10 + roll_dice(2, power/2), 최대 100턴|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/olgrebs_last_mercy.png?raw=true) **올그렙의 마지막 자비(Olgreb's Last Mercy)**|
+|:--|
+|Memoirs of the virtuoso|
+|7레벨 독|
+|**스마이트**, **5칸**, 중독된 몹에게만 사용 가능<br>대상의 중독을 없애고, **중독 수치만큼** 저항 불가 피해<br>**피해량**: dam_dice(**중독 수치**x3, 12 + div_rand_round(스펠파워x6, 100)|
+|**사살 성공시 3*3 저항 불가 피해를 주는 폭발 발생**<br>**피해량**: calc_dice(4, **폭발한 몹의 최대 HP**x2 + 6 + div_rand_round(스펠파워, 40))|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/earth/will_of_earth.png?raw=true) **대지의 의지(Will of Earth)**|
+|:--|
+|Stalking|
+|4레벨 대지/변이|
+|근처의 굴착 가능한 벽을 허물고 Earth() 중첩 획득<br>능력 탭에서 **Earth 중첩을 소모하여 벽 생성** 가능<br>용암, 물에 사용하여 **바닥**을 메울 수도 있음|
+|이렇게 생성된 벽/바닥은 **짧은 시간 동안만 유지됨**<br>벽의 경우, 굴착 가능한 벽처럼 LRD로 파괴 가능함|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/transmutation/wall_camoflage.png?raw=true) **벽 위장(Wall Camoflage)**|
+|:--|
+|Stalking|
+|5레벨 대지/변이|
+|근처의 굴착 가능한 **벽에 녹아들어 시야에서 벗어남**<br>벽 안에 있는 동안 **공격 가능**<br>**지속시간**: 20 + random2(1 + 스펠파워 / 5), 최대 100턴|
+|벽 통과와 달리 오직 **1칸 깊이**까지만 녹아들 수 있음<br>(= 1칸짜리 벽은 녹아들기 -> 반대편으로 나올 수 있음)|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/ice/condensation_shield.png?raw=true) **응결의 방패(Condensation Shield)**|
+|:--|
+|Alchemy, War Chants|
+|4레벨 얼음|
+|8 + (스펠파워x0.15) 만큼 **SH 증가**<br>**지속시간**: 15 + random2(스펠파워), 최대 40턴|
+|방패를 착용했거나 불꽃의 고리 상태에서는 시전 불가|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/elemental_weapon.png?raw=true) **원소 무기(Elemental Weapon)**|
+|:--|
+|War Chants|
+|3레벨 부여|
+|**Elem** 상태가 되며, 원소 주문 시전시 해당 속성으로 전환<br>들고 있는 무기에 전환된 **속성 부여 및 추가 강화**<br>**강화 수치**: 해당 학파 레벨/3, 27레벨에 +9<br>**지속시간**: 8 + roll_dice(2, 스펠파워), 최대 100턴|
+|아티팩트가 아니고, 아무런 속성도 부여되지 않은 무기에만 적용됨|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/flame_strike.png?raw=true) **불꽃 강타(Flame Strike)**|
+|:--|
+|War Chants|
+|4레벨 화염/부여|
+|근접공격할 때마다 MP를 소모하여 **부채꼴 범위의 화염 폭발** 발생<br>소모되는 MP량은 **공격 속도와 최대 MP**에 따라 결정됨<br>폭발 피해량은 **근접공격 피해량**에 따라 결정됨<br>**지속시간**: 8 + roll_dice(2, 스펠파워), 최대 100턴|
+|효과가 끝나거나, MP가 소진되면 30-50턴간 **과열**(Overheat)되어 **MP 재생 불가**<br>라바 오크가 시전하면 즉시 온도를 최대치로 높임|
+
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/summoning/summon_elemental.png?raw=true) **원소 소환(Summon Elemental)**|
+|:--|
+|(책)|
+|6레벨 소환/변이|
+|지정한 위치의 환경에 따라 화염/냉기/대기/대지 정령 소환<br>**지속시간**: min(2 + (random2(스펠파워) / 5), 6)|
+|대기 정령은 Vortex 주문 탓에 밸런스 상 소환 확률이 다소 낮음|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/necromancy/cigotuvis_plague.png?raw=true) **시고투비의 역병(Cigotuvi's Plague)**|
+|:--|
+|Unlife|
+|5레벨 강령/저주|
+|몹 하나에게 **역병** 유발과 함께 **혼란시킴**<br>**피**가 튀거나 **근접**공격받은 대상에게 **전염시킴**<br>역병에 걸린 몹이 죽으면 **흉물체**(abomination)로 다시 일어남<br>**지속시간**: (10 + random2avg(ench_power / 2, 2)) * BASELINE_DELAY|
+|**플레이어가 전염될 경우 돌연변이 발생 가능**|
+|**좀비화 가능한 몹**에게만 효과가 적용됨<br>진에게 혼돈스러운 주문(chaotic)으로 분류됨<br>고자그 신도는 혼란만 적용되며, **흉물체가 생성되지 않음**|
