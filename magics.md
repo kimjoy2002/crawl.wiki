@@ -82,9 +82,18 @@
 
 <br>
 
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/necromancy/control_undead.png?raw=true) **언데드 제어(Control Undead)**|
+|:--|
+|4레벨 강령|
+|Necromancy|
+|시야 전체의 **언데드** 몹을 **일시적으로 예속**함, MR로 저항 가능|
+
+
+<br>
+
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/eringyas_rootspike.png?raw=true) **에링야의 뿌리송곳**|
 |:--|
-|Power, Memoirs of the virtuoso|
+|Power, **Memoirs of the virtuoso**|
 |5레벨 독/파괴|
 |사거리 안의 몹 하나에게 **독(40%) + 물리(60%)** 피해<br>**피해량**: 9 + random2(3 + div_rand_round(스펠파워, 4))<br>**스마이트**, 스펠파워에 비례하여 사거리 증가(**3-6**)|
 
@@ -92,7 +101,7 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/poison_gland.png?raw=true) **독선(Poison Gland)**|
 |:--|
-|Enchantment, Memoirs of the virtuoso|
+|Enchantment, **Memoirs of the virtuoso**|
 |5레벨 독/부여|
 |근접공격 성공시 몹의 독 저항을 **하나씩 감쇄**시킴<br>**지속시간**: 10 + roll_dice(2, power/2), 최대 100턴|
 
@@ -100,7 +109,7 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/olgrebs_last_mercy.png?raw=true) **올그렙의 마지막 자비(Olgreb's Last Mercy)**|
 |:--|
-|Memoirs of the virtuoso|
+|**Memoirs of the virtuoso**|
 |7레벨 독|
 |**스마이트**, **5칸**, 중독된 몹에게만 사용 가능<br>대상의 중독을 없애고, **중독 수치만큼** 저항 불가 피해<br>**피해량**: dam_dice(**중독 수치**x3, 12 + div_rand_round(스펠파워x6, 100)|
 |**사살 성공시 3*3 저항 불가 피해를 주는 폭발 발생**<br>**피해량**: calc_dice(4, **폭발한 몹의 최대 HP**x2 + 6 + div_rand_round(스펠파워, 40))|
@@ -170,15 +179,29 @@
 |**플레이어가 전염될 경우 돌연변이 발생 가능**|
 |**좀비화 가능한 몹**에게만 효과가 적용됨<br>진에게 혼돈스러운 주문(chaotic)으로 분류됨<br>고자그 신도는 혼란만 적용되며, **흉물체가 생성되지 않음**|
 
+<br>
+
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/transmutation/eldritch_form.png?raw=true) **섬뜩한 형상(Eldritch Form)**|
 |:--|
-|Grand Grimoire|
+|**Grand Grimoire**|
 |9레벨 변이|
 |![](https://user-images.githubusercontent.com/15514433/85691024-169cf900-b70f-11ea-9147-2286d075cb66.png)<br>**촉수괴물**로 변신함|
 |선신 신도가 시전 시 파문당함|
 
 |**촉수괴물(Monster)**|
 |:--|
-|거대함<br>맨손 피해량 5<br>힘 +10<br>HP +60%<br>AC 25, GDR 39<br>rF+, rC+, rN+++, rPois+++, rRot, rPetr, rFlay, **rTorment**<br>**마법 면역**<br>플레이어로부터 **촉수**가 뻗어나옴(조이기 공격)<br>적과 처음 마주칠 때마다 **HD 비례 광란**(driven in mad)<br>변신할 때마다 **돌연변이 발생**<br>변신한 상태가 지속될수록 **돌연변이 발생**<br>변신한 상태에서 대부분의 **돌연변이가 억제됨**<br>변신한 상태에서 **물약, 두루마리 사용 불가**|
+|거대함<br>수영 가능<br>맨손 피해량 5<br>힘 +10<br>HP +60%<br>AC 25, GDR 39<br>rF+, rC+, rN+++, rPois+++, rRot, rPetr, rFlay, **rTorment**<br>**마법 면역**<br>플레이어로부터 **촉수**가 뻗어나옴(조이기 공격)<br>적과 처음 마주칠 때마다 **HD 비례 광란**(driven in mad)<br>변신할 때마다 **돌연변이 발생**<br>변신한 상태가 지속될수록 **돌연변이 발생**<br>변신한 상태에서 대부분의 **돌연변이가 억제됨**<br>변신한 상태에서 **물약, 두루마리 사용 불가**|
 
+<br>
 
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/translocation/singularity.png?raw=true) **특이점(Singularity)**|
+|:--|
+|**Akashic Record**|
+|9레벨 전이|
+|시야 안의 원하는 지점에 **특이점** 생성<br>시전 시 플레이어는 지속시간만큼 **감속됨**<br>시전 시 굉장히 강한 소음 발생(**20**)<br>**지속시간**: 스펠파워/20, 최대 10턴|
+
+|**특이점(singularity)**|
+|:--|
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/mon/nonliving/singularity1.png?raw=true)|
+|**HD**: (스펠파워/10) + 1<br>지속시간이 끝나면 체력이 남아있어도 소멸함|
+|매 턴마다 **2칸** 안의 모든 몹을 끌어당기며 피해를 줌<br>피해량은 몹과 특이점 사이의 **거리**, **특이점의 HD**에 비례함<br>겔의 위압과 마찬가지로 끌어당겨진 몹은 **1턴동안 고정됨**(pinned)|
