@@ -169,3 +169,16 @@
 |몹 하나에게 **역병** 유발과 함께 **혼란시킴**<br>**피**가 튀거나 **근접**공격받은 대상에게 **전염시킴**<br>역병에 걸린 몹이 죽으면 **흉물체**(abomination)로 다시 일어남<br>**지속시간**: (10 + random2avg(ench_power / 2, 2)) * BASELINE_DELAY|
 |**플레이어가 전염될 경우 돌연변이 발생 가능**|
 |**좀비화 가능한 몹**에게만 효과가 적용됨<br>진에게 혼돈스러운 주문(chaotic)으로 분류됨<br>고자그 신도는 혼란만 적용되며, **흉물체가 생성되지 않음**|
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/transmutation/eldritch_form.png?raw=true) **섬뜩한 형상(Eldritch Form)**|
+|:--|
+|Grand Grimoire|
+|9레벨 변이|
+|![](https://user-images.githubusercontent.com/15514433/85691024-169cf900-b70f-11ea-9147-2286d075cb66.png)<br>**촉수괴물**로 변신함|
+|선신 신도가 시전 시 파문당함|
+
+|**촉수괴물(Monster)**|
+|:--|
+|거대함<br>맨손 피해량 5<br>힘 +10<br>HP +60%<br>AC 25, GDR 39<br>rF+, rC+, rN+++, rPois+++, rRot, rPetr, rFlay, **rTorment**<br>**마법 면역**<br>플레이어로부터 **촉수**가 뻗어나옴(조이기 공격)<br>변신하는 순간 **시야 전체에 HD 비례 광기 효과**<br>변신할 때마다 **돌연변이 발생**<br>변신한 상태가 지속될수록 **돌연변이 발생**<br>변신한 상태에서 대부분의 **돌연변이가 억제됨**<br>변신한 상태에서 **물약, 두루마리 사용 불가**|
+
+
