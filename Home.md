@@ -27,4 +27,5 @@
   * [지바(리워크)](https://github.com/kimjoy2002/crawl/wiki/jiyva)
   * [위대한 뱀(신규)](https://github.com/kimjoy2002/crawl/wiki/the_great_wyrm)
   * [이머스 테하(신규)](https://github.com/kimjoy2002/crawl/wiki/imus_thea)
+  * [너머의 군단(신규)](https://github.com/kimjoy2002/crawl/wiki/legion_from_beyond)
 * [마법들](https://github.com/kimjoy2002/crawl/wiki/magics)
