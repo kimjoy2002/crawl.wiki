@@ -1,5 +1,91 @@
 [기반 소스](https://github.com/FlowingWriter/addedcrawl/commit/cad2d11b0c9f3892b5025adf41b7e8bce4b53a32) - [설명](https://namu.wiki/w/%EB%84%88%EB%A8%B8%EC%9D%98%20%EA%B5%B0%EB%8B%A8)
 
+## **너머의 군단 Legion from beyond**
+
+|![](https://github.com/youredoomed/the_legion_from_beyond/blob/2ac6ef7faabeec0dae69b2040e82810f8e8386c3/crawl-ref/source/rltiles/dngn/altars/legion.png?raw=true)|
+|:-:|
+|고삐 풀린 무한한 군세, **너머의 군단**|
+|**중립, 소환술 기반**|
+
+> _"Lead the Legion, our leader!"<br>_
+> _"군단을 이끄소서, 우리의 지도자시여!"_
+
+> The Legion from beyond is a collection of unbridled forces that consist of
+innumerable beasts, spirits, demons, and monsters, exist at the boundary
+betwixt other planes. The minions of the Legion have no free will, and are
+faithful to only one purpose - instinct to follow the will of the leader.
+Summoners who want to control unbridled forces of the Legion contacts them,
+they will obey any orders. It would be, if only the Legion were summoned,
+and only the Legion would be awarded the pact to lead.<br>
+> 너머의 군단은 차원들의 경계에 존재하는 무수한 수의 짐승, 정령, 악마, 그리고 괴물들로 이루어진 고삐 풀린 군세이다. 이들에게서 자유의지를 찾아볼 순 없지만, 이들은 단 하나의 목적에 충실하다; 지도자의 의지에 복종하려는 본능이 그것이다. 
+<br>
+
+## 권능
+> Followers of Imus Thea can reflect all kinds of upcoming missiles, including
+magical beams. Instead, Imus Thea demands worshippers become mirror, and project
+more wider world, because those projections make domain of mirror-god more wider.
+If they accept the aspect of mirror, their bodies become fragile and unable to
+wear heavy armours and any kinds of shields, and lose accuracy when using two-handed
+weapons. Nevertheless, those who accept these will able to blinds enemies with prismatic
+prism, and able to shatter themselves to duplicate themselves.
+<br>
+> 이머스 테하의 추종자들은 마법 광선을 비롯한 모든 종류의 투사체를 반사할 수 있다. 대신, 이무스 테하는 숭배자들로 하여금 자신의 거울이 되어 더 넓은 세상을 투영하기를 원한다. 그럴수록 거울의 신이 다스리는 영역이 넓어지기 때문이다. 만약 숭배자들이 거울의 위상을 받아들인다면, 그들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되어 중갑과 방패의 무게를 견딜 수 없어지고, 양손무기처럼 무거운 무기를 휘두를 때 명중률을 조금 잃게 된다. 그럼에도 거울의 위상을 받아들인 자는, 분광성 프리즘으로 적들을 눈부시게 만들 수 있으며, 그들 스스로를 두 조각으로 깨뜨려 복제할 수 있다.
+
+* 이머스 테하의 신앙은 **탐험**을 통해 얻을 수 있습니다.
+
+### 0성: 잘 닦인 자(Well-Polished)
+* **투사체 반사:** 모든 종류의 물리적, 마법적 투사체를 반사합니다. 반사 확률은 신앙에 비례하여 10~80%로, 상태창에 반사 확률이 Mirror(확률)로 표시됩니다. 반사는 회피와 함께 판정하므로, 회피의 성공 여부와 상관없이 반사시킬 확률이 존재합니다.
+* **파손주의:** 당신의 몸은 거울을 닮아 깨지기 쉬워졌으므로, **중갑(ER 5 이상)과 방패**를 착용할 수 없다. 또한 양손무기의 명중률에 -20% 페널티를 받습니다.
+  * 이 제약은 이머스 테하를 더이상 믿지 않게 되면 사라집니다.
+
+<br>
+
+### 1성: 광학자(Opticsist)
+없음.
+
+<br>
+
+### 2성: 광학자(Opticsist)
+없음.
+
+<br>
+
+### 3성: 분광성의(Prismatic)
+![](https://user-images.githubusercontent.com/63277765/90541395-84204f80-e1bd-11ea-98ad-7bac87169f28.png) ![](https://user-images.githubusercontent.com/63277765/90541806-23454700-e1be-11ea-9c4d-3001879551ec.gif) **분광성 프리즘 Prismatic Prism:** 2-3 신앙, 4MP 소모, 기도술 기반.<br>
+시야 내 4칸 안의 원하는 위치에 분광성 프리즘을 생성합니다. 프리즘은 3턴 후 사라지지만 , 그때까지 매 턴마다 주변 2칸 안의 적들을 아무런 피해 없이 실명시킵니다.
+
+<br>
+
+### 4성: 만화경(Kaleidoscope)
+없음.
+
+<br>
+
+### 5성: 거울 속의 _종족_(_species_ In the Mirror)
+![](https://user-images.githubusercontent.com/63277765/90541392-8387b900-e1bd-11ea-8bd2-fa5f87fbed38.png) **분산 Fragmentation:** 5-7 신앙, 6MP, **현재 체력의 절반** 소모, 기도술 기반.<br>
+기도술과 신앙에 비례하여 지속시간이 길어지는 플레이어의 **거울상**을 하나 소환합니다. 거울상의 체력은 플레이어가 소모한 체력(=발동하는 순간 현재 체력의 절반)을 지닌 채로, 플레이어의 장비와 주문 및 상태이상(헤이스트, **죽음의 문턱** 등)을 대부분 동일하게 받습니다. 여럿으로 조각낼수록 플레이어의 화력이 엄청나게 강해집니다!
+
+<br>
+
+### 6성: 끝없는 스펙트럼(Countless Spectrum)
+없음.
+
+<br>
+
+## 징벌
+> _"Reflect on yourself!"<br>_
+> _"너 스스로를 반성해보거라!"_
+
+> Imus Thea will punish its old followers from countless parallel realms.
+The betrayer of mirror-god will be encountered with their self from mirror,
+with same equipment and spells as them, and will be nailed to the point
+where they couldn't run away by overlapping the world around them.<br>
+> 이머스 테하는 감히 무수한 거울 속의 평행 세계를 저버린 옛 추종자를 징벌할 것이다. 거울의 신을 배신한 자들은 자신과 똑같은 장비와 주문을 지닌 채 거울로부터 나타난 자기자신을 마주치게 된다. 또한, 이머스 테하는 그들 주변의 세계를 겹쳐 그들이 공간이동으로 도망칠 수 없도록 못박아둘 것이다.
+
+* 플레이어의 레벨에 비례하여 -Tele 효과. 최소 50턴에서 최대 200턴.
+* 플레이어와 동일한 레벨, 장비, 주문을 지닌 거울상이 생성됩니다.
+
+
 신앙 획득: 적 살해
 신앙 감소: 왈도/트로그처럼 살해 기반 신앙과 동일한 속도로 감소
 신앙 제한: summoning 학파 들어간 주문 제외한 다른 수단으로 아군 보유 불가능. 김치죽에 추가된 캐러밴은 아직 해당사항 없음.
