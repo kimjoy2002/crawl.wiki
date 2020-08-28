@@ -17,7 +17,7 @@ faithful to only one purpose - instinct to follow the will of the leader.
 Summoners who want to control unbridled forces of the Legion contacts them,
 they will obey any orders. It would be, if only the Legion were summoned,
 and only the Legion would be awarded the pact to lead.<br>
-> 너머의 군단은 차원들의 경계에 존재하는 무수한 수의 짐승, 정령, 악마, 그리고 괴물들로 이루어진 고삐 풀린 군세이다. 이들에게서 자유의지를 찾아볼 순 없지만, 이들은 단 하나의 목적에 충실하다; 지도자의 의지에 복종하려는 본능이 그것이다. 고삐 풀린 군세를 이 세상에 풀어놓으려는 자에게, 군단은 오직 군단만을 이끌겠다는 계약 아래 그 어떤 명령에도 복종할 것이다.
+> 너머의 군단은 차원들의 경계에 존재하는 무수한 수의 짐승, 정령, 악마, 그리고 괴물들로 이루어진 고삐 풀린 군세이다. 이들에게서 자유의지를 찾아볼 순 없지만, 이들은 단 하나의 목적에 충실하다; 지도자의 의지에 복종하려는 본능이 그것이다. 고삐 풀린 군세를 이 세상에 풀어놓으려는 자에게, 군단은 오직 군단만을 이끌겠다는 계약 아래 어떤 명령에도 복종할 것이다.
 <br>
 
 ## 권능
@@ -27,45 +27,52 @@ but they're hard to abjured and obey to any order, sended by thought instantly, 
 overwhelm their minds to hold their position until they die. Powerful leaders of the
 Legion, can force their minions into the battle-trans when they slay enemies. Under
 the control of the most dominant leader, minions of the Legion can sustain themselves
-from death briefly.
-<br>
+from death briefly.<br>
 > 군단을 이끌기로 계약한 자는 너머로부터 군단의 소환수들을 불러내는 법을 배우게 될 것이다. 군단의 소환수들은 평범한 소환사의 것과 다를 바 없어 보이지만, 송환시키기 어려우며 생각만으로 즉시 명령할 수 있다는 차이점이 있다. 이를 이용하여 소환수의 정신을 완전히 압도하면, 지금 있는 자리를 죽을 때 까지 지키라는 명령할 수 있다. 군단의 강력한 지도자들은 소환수들이 적을 쓰러뜨렸을 때 무아지경에 빠지도록 강제할 수도 있다. 그리고 가장 지배적인 지도자 휘하의 군단은 아주 짧은 시간 동안 그들 스스로를 죽음으로부터 지탱할 수 있다.
 
-* 너머의 신앙은 **적 살해**을 통해 얻을 수 있습니다.
+* 너머의 군단의 신앙은 **적 살해**을 통해 얻을 수 있습니다.
 
-### 0성: 잘 닦인 자(Well-Polished)
-* **송환술 저항**: <br>
-* **즉시 명령**: 패시브. 아군에게 **"t"**키 입력으로(t-a. t-p, t-s, t-f, t-g 등) 명령을 내릴 때 **턴을 소모하지 않습니다.**
+### 0성: 계약한 자(Pactmaker)
+* **송환술 저항**: 패시브. 적이 시전한 송환술의 위력을 **(3 + 소환술)/3**만큼 **나눕니다.**
+  * 소환술 27레벨에서 송환술의 위력/10이 되어 송환술의 효과를 90%만큼 경감하게 됩니다.<br>
+* **즉시 명령**: 패시브. 아군에게 **t**키 입력으로(t-a. t-p, t-s, t-f, t-g 등) 명령을 내릴 때 **턴을 소모하지 않습니다.**
 
 <br>
 
-### 1성: 광학자(Opticsist)
-* **위치 지정(Poition summonr)**: **노코스트, 소모값 없음**.
+### 1성: 무리를 이끄는 자(Pack-bringer)
+![](https://github.com/youredoomed/the_legion_from_beyond/blob/2ac6ef7faabeec0dae69b2040e82810f8e8386c3/crawl-ref/source/rltiles/gui/invocations/legion_positioning.png?raw=true) **위치 지정(Poition summonr)**: 소모값 없음, **턴 소모 없음**, 우호적인 소환수에게만 사용 가능.
 <br>
+시야 안의 소환수 하나에게 **현재 위치를 벗어나지 않도록** 명령합니다. 이미 명령받은 대상에게 사용하면 **다시 움직일 수 있게** 허락합니다.
+* **매혹된 악마**는 매혹이 풀리면 위치 지정의 효과도 풀립니다.
+* 촉수형 몹에게는 사용할 수 없습니다.
 
-### 2성: 광학자(Opticsist)
+### 2성: 주동자(Ringleader)
 없음.
 
 <br>
 
-### 3성: 분광성의(Prismatic)
-![](https://user-images.githubusercontent.com/63277765/90541395-84204f80-e1bd-11ea-98ad-7bac87169f28.png) ![](https://user-images.githubusercontent.com/63277765/90541806-23454700-e1be-11ea-9c4d-3001879551ec.gif) **분광성 프리즘 Prismatic Prism:** 2-3 신앙, 4MP 소모, 기도술 기반.<br>
-시야 내 4칸 안의 원하는 위치에 분광성 프리즘을 생성합니다. 프리즘은 3턴 후 사라지지만 , 그때까지 매 턴마다 주변 2칸 안의 적들을 아무런 피해 없이 실명시킵니다.
+### 3성: 두목(Chieftain)
+* **고무**: 패시브. 우호적인 소환수가 적을 살해할 때마다 고무(Inspired)될 확률이 생깁니다. 고무된 대상은 소환이 끝날 때 까지 **영구적인 버프**를 받습니다.
+  * 대상이 자연적인 능력/권능/주문을 쓸 수 있다면 해당 능력의 위력이 원래 HD보다 **+5**만큼 증가합니다. 그외의 대상은 **힘**(Might) 효과를 받습니다.
+  * 고무될 확률은 소환술 레벨에 비례하지만, **최소 10%** 확률이 보장됩니다. 소환술 3레벨 이상부터 **((소환술/3)+1)x5**만큼, **최대 45%** 확률로 고무됩니다.
 
 <br>
 
-### 4성: 만화경(Kaleidoscope)
+### 4성: 거물(Magnate)
 없음.
 
 <br>
 
-### 5성: 거울 속의 _종족_(_species_ In the Mirror)
-![](https://user-images.githubusercontent.com/63277765/90541392-8387b900-e1bd-11ea-8bd2-fa5f87fbed38.png) **분산 Fragmentation:** 5-7 신앙, 6MP, **현재 체력의 절반** 소모, 기도술 기반.<br>
-기도술과 신앙에 비례하여 지속시간이 길어지는 플레이어의 **거울상**을 하나 소환합니다. 거울상의 체력은 플레이어가 소모한 체력(=발동하는 순간 현재 체력의 절반)을 지닌 채로, 플레이어의 장비와 주문 및 상태이상(헤이스트, **죽음의 문턱** 등)을 대부분 동일하게 받습니다. 여럿으로 조각낼수록 플레이어의 화력이 엄청나게 강해집니다!
+### 5성: 군주(Monarch)
+![](https://github.com/youredoomed/the_legion_from_beyond/blob/2ac6ef7faabeec0dae69b2040e82810f8e8386c3/crawl-ref/source/rltiles/gui/invocations/legion_immortal.png?raw=true) **불멸의 군단 Immortal Legion:** 4 신앙, 4MP, 소환술 기반, 우호적인 소환수에게만 사용 가능.<br>
+시야 안의 소환수 하나의 HP를 1로 만드는 대신, **최소 3턴 ~ (소환술+1)/3**턴 동안 **죽음의 문턱**(Death's Door) 효과를 부여하여 모든 피해를 무시하게 만듭니다. 죽음의 문턱 효과가 끝날 때까지는 소환수의 소환 지속시간이 연장됩니다.
+* **매혹된 악마**에게 사용해도 죽음의 문턱 효과가 끝날 때까지는 매혹이 연장됩니다.
+* 연장된 소환 지속시간도 송환술의 영향을 받으므로, 죽음의 문턱이 끝나기 전에 송환당할 수 있습니다.
+* 촉수형 몹에게는 사용할 수 없습니다.
 
 <br>
 
-### 6성: 끝없는 스펙트럼(Countless Spectrum)
+### 6성: 너머의 지배자(Sovereign of beyond)
 없음.
 
 <br>
