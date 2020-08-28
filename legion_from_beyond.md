@@ -17,32 +17,30 @@ faithful to only one purpose - instinct to follow the will of the leader.
 Summoners who want to control unbridled forces of the Legion contacts them,
 they will obey any orders. It would be, if only the Legion were summoned,
 and only the Legion would be awarded the pact to lead.<br>
-> 너머의 군단은 차원들의 경계에 존재하는 무수한 수의 짐승, 정령, 악마, 그리고 괴물들로 이루어진 고삐 풀린 군세이다. 이들에게서 자유의지를 찾아볼 순 없지만, 이들은 단 하나의 목적에 충실하다; 지도자의 의지에 복종하려는 본능이 그것이다. 
+> 너머의 군단은 차원들의 경계에 존재하는 무수한 수의 짐승, 정령, 악마, 그리고 괴물들로 이루어진 고삐 풀린 군세이다. 이들에게서 자유의지를 찾아볼 순 없지만, 이들은 단 하나의 목적에 충실하다; 지도자의 의지에 복종하려는 본능이 그것이다. 고삐 풀린 군세를 이 세상에 풀어놓으려는 자에게, 군단은 오직 군단만을 이끌겠다는 계약 아래 그 어떤 명령에도 복종할 것이다.
 <br>
 
 ## 권능
-> Followers of Imus Thea can reflect all kinds of upcoming missiles, including
-magical beams. Instead, Imus Thea demands worshippers become mirror, and project
-more wider world, because those projections make domain of mirror-god more wider.
-If they accept the aspect of mirror, their bodies become fragile and unable to
-wear heavy armours and any kinds of shields, and lose accuracy when using two-handed
-weapons. Nevertheless, those who accept these will able to blinds enemies with prismatic
-prism, and able to shatter themselves to duplicate themselves.
+> Pactmakers who make a pact to lead the Legion, will learn how to summon minions
+of the Legion from beyond. Those minions look no different from common summoner's,
+but they're hard to abjured and obey to any order, sended by thought instantly, can
+overwhelm their minds to hold their position until they die. Powerful leaders of the
+Legion, can force their minions into the battle-trans when they slay enemies. Under
+the control of the most dominant leader, minions of the Legion can sustain themselves
+from death briefly.
 <br>
-> 이머스 테하의 추종자들은 마법 광선을 비롯한 모든 종류의 투사체를 반사할 수 있다. 대신, 이무스 테하는 숭배자들로 하여금 자신의 거울이 되어 더 넓은 세상을 투영하기를 원한다. 그럴수록 거울의 신이 다스리는 영역이 넓어지기 때문이다. 만약 숭배자들이 거울의 위상을 받아들인다면, 그들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되어 중갑과 방패의 무게를 견딜 수 없어지고, 양손무기처럼 무거운 무기를 휘두를 때 명중률을 조금 잃게 된다. 그럼에도 거울의 위상을 받아들인 자는, 분광성 프리즘으로 적들을 눈부시게 만들 수 있으며, 그들 스스로를 두 조각으로 깨뜨려 복제할 수 있다.
+> 군단을 이끌기로 계약한 자는 너머로부터 군단의 소환수들을 불러내는 법을 배우게 될 것이다. 군단의 소환수들은 평범한 소환사의 것과 다를 바 없어 보이지만, 송환시키기 어려우며 생각만으로 즉시 명령할 수 있다는 차이점이 있다. 이를 이용하여 소환수의 정신을 완전히 압도하면, 지금 있는 자리를 죽을 때 까지 지키라는 명령할 수 있다. 군단의 강력한 지도자들은 소환수들이 적을 쓰러뜨렸을 때 무아지경에 빠지도록 강제할 수도 있다. 그리고 가장 지배적인 지도자 휘하의 군단은 아주 짧은 시간 동안 그들 스스로를 죽음으로부터 지탱할 수 있다.
 
-* 이머스 테하의 신앙은 **탐험**을 통해 얻을 수 있습니다.
+* 너머의 신앙은 **적 살해**을 통해 얻을 수 있습니다.
 
 ### 0성: 잘 닦인 자(Well-Polished)
-* **투사체 반사:** 모든 종류의 물리적, 마법적 투사체를 반사합니다. 반사 확률은 신앙에 비례하여 10~80%로, 상태창에 반사 확률이 Mirror(확률)로 표시됩니다. 반사는 회피와 함께 판정하므로, 회피의 성공 여부와 상관없이 반사시킬 확률이 존재합니다.
-* **파손주의:** 당신의 몸은 거울을 닮아 깨지기 쉬워졌으므로, **중갑(ER 5 이상)과 방패**를 착용할 수 없다. 또한 양손무기의 명중률에 -20% 페널티를 받습니다.
-  * 이 제약은 이머스 테하를 더이상 믿지 않게 되면 사라집니다.
+* **송환술 저항**: <br>
+* **즉시 명령**: 패시브. 아군에게 **"t"**키 입력으로(t-a. t-p, t-s, t-f, t-g 등) 명령을 내릴 때 **턴을 소모하지 않습니다.**
 
 <br>
 
 ### 1성: 광학자(Opticsist)
-없음.
-
+* **위치 지정(Poition summonr)**: **노코스트, 소모값 없음**.
 <br>
 
 ### 2성: 광학자(Opticsist)
