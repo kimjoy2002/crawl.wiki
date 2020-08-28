@@ -90,4 +90,4 @@ Legion with powerful summoning spell will arrive to make you obey.<br>
 
 * 플레이어의 레벨에 비례하여 쉐도우 크리처 시전. 송환술이 먹히긴 하지만...
 * 징벌이 지속되는 동안 소환술 주문을 시전하면 **33% 확률로 반드시 실패함.**
-* 강철인장 소환사(볼트에서 리콜쓰는몹), 할라지드 워록(소금방 소환사몹), 그레이트 머미가 플레이어 레벨 비례해서 징벌부대로 등장.
+* **강철인장 소환사**([Ironbrand Convoker](https://namu.wiki/w/%EB%8D%98%EC%A0%84%20%ED%81%AC%EB%A1%A4/%EB%AA%AC%EC%8A%A4%ED%84%B0/%EC%9D%B8%EA%B0%84%ED%98%95?from=%EB%8F%8C%EC%A3%BD%20%EC%9D%B8%EA%B0%84#s-2.9)), **할라지드 흑마도사**([Halazid warlock](https://namu.wiki/w/%EB%8D%98%EC%A0%84%20%ED%81%AC%EB%A1%A4/%EB%AA%AC%EC%8A%A4%ED%84%B0/%EC%96%B8%EB%8D%B0%EB%93%9C#s-6.3)), **위대한 미라**([Greater Mummy](https://namu.wiki/w/%EB%8D%98%EC%A0%84%20%ED%81%AC%EB%A1%A4/%EB%AA%AC%EC%8A%A4%ED%84%B0/%EC%96%B8%EB%8D%B0%EB%93%9C#s-7.4))가 플레이어 레벨 비례해서 징벌부대로 등장.
