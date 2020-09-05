@@ -1,4 +1,8 @@
-천사
+![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/angel.png?raw=true)<br>
+**천사 Angel**
+> "Holy species who believe in three good gods. They do not abandon faith, and They hate evil behavior. They do not need to eat and are resistant to various type."<br>
+> "천사들은 세 선신을 섬기는 신성한 종족이다. 이들은 선신 신앙을 저버릴 수 없으며, 선신들과 마찬가지로 사악한 행위를 싫어한다. 이들은 살기 위해 음식을 먹을 필요가 없으며, 다양한 종류의 피해에 저항력을 지닌다."
+
 기본 능력치 | Str 10, Int 10, Dex 10
 -- | --
 레벨보너스 | 보통 HP, 보통 MP, 경험치 -1<br /> 5레벨마다 랜덤한 능력치 1 상승<br /> 레벨 당 마법 저항력 4 상승
