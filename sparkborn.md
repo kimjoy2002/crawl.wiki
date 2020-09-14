@@ -1,6 +1,6 @@
 ![sparkborn](https://user-images.githubusercontent.com/63227949/93011400-f58eca80-f5d0-11ea-8eda-b9689231bc3f.png)
 **스파크본(Sparkborn, Sb)**
-> "Sparkborns are distant relatives of Raijus. Their essence is the inner lightning, so electricity does no harm to them, but loses magic at the water. Sometimes, their body bursts into into living lightning when damaged, move to nearby choosed spot, and dealt damage on a trail. Suppresing this 'blink-bolt' will cause contamination."
+> "Sparkborns are distant relatives of Raijus. Their essence is inner lightning, so electricity does no harm to them, but they lose all magic reserves in water. Sometimes their bodies burst into living lightning when when damaged, and they move to a nearby chosen spot and deal damage to anything on the path. Suppressing Blink-Bolt will cause contamination."
 > "스파크본은 라이쥬의 먼 친척이다. 그들의 정수는 내재된 번개이므로, 그들은 전기로부터 아무런 피해를 받지 않지만 물에서는 마력을 잃어버린다. 때때로, 이들의 몸은 살아있는 번개의 형태로 작렬하여, 가까운 거리의 원하는 지점으로 순식간에 움직이면서 그 경로에 피해를 줄 수 있다. 다만, 이런 '번개 점멸'을 억누르는 행위는 마법오염을 유발할 것이다."
 
 기본 능력치 | 힘 7, 지능 9, 민첩 8
