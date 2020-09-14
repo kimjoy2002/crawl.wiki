@@ -1,4 +1,4 @@
-![sparkborn](https://user-images.githubusercontent.com/70068816/93006628-877ae100-f599-11ea-8700-073a2d7da1d2.png)
+![sparkborn](https://user-images.githubusercontent.com/63227949/93011400-f58eca80-f5d0-11ea-8eda-b9689231bc3f.png)
 **스파크본(Sparkborn, Sb)**
 > "Sparkborns are distant relatives of Raijus. Their essence is the inner lightning, so electricity does no harm to them, but loses magic at the water. Sometimes, their body bursts into into living lightning when damaged, move to nearby choosed spot, and dealt damage on a trail. Suppresing this 'blink-bolt' will cause contamination."
 > "스파크본은 라이쥬의 먼 친척이다. 그들의 정수는 내재된 번개이므로, 그들은 전기로부터 아무런 피해를 받지 않지만 물에서는 마력을 잃어버린다. 때때로, 이들의 몸은 살아있는 번개의 형태로 작렬하여, 가까운 거리의 원하는 지점으로 순식간에 움직이면서 그 경로에 피해를 줄 수 있다. 다만, 이런 '번개 점멸'을 억누르는 행위는 마법오염을 유발할 것이다."
@@ -21,7 +21,7 @@
 -1 | -1 | -2 | -2 | **+1** | **+1**
 
 **종족 변이**
-- **번개 점멸**: 최대 HP의 10%보다 높은 피해를 받거나, 독을 제외한 피해로부터 매번 10% 확률로 3칸짜리 컨블이 시전됨.
+- **번개 점멸**: 최대 HP의 10%보다 높은 피해를 받거나, 독을 제외하고 1 이상의 피해를 받을 때마다 매번 10% 확률로 3칸짜리 컨블이 시전됨.
   - 이때 컨블을 **취소하면**(위치를 바꾸지 않으면) 마법오염이 크게 쌓임. 탭질하다 실수로 취소 못하게 시각효과 + y/n 물어봄.
   - 컨블로 도착한 지점과 출발한 지점을 잇는 필중 번개빔을 발사함. 피해량은 플레이어의 레벨에 비례하며, 동일 레벨에서 낼 수 있는 화력 평균치보다 조금 더 강한 피해를 줌.
   - 한번 쓰면 쿨타임 돌아감. 10-20턴. 드문 경우지만 도착 지점에 투명하거나 등등으로 이미 몹이 있었다면 일반적인 블링크로 대체되며 5-10턴으로 쿨타임이 돌아감. 이때도 번개빔은 발사되지만 플레이어가 도착지점을 통제할 수 없어 위험해짐.
