@@ -1,5 +1,5 @@
 
-![wight](https://user-images.githubusercontent.com/70068816/91672097-11bd5100-eb67-11ea-8614-efe599e83aaf.png)
+![wight](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/wight.png)
 **와이트 Wight**
 > "Wights are an ancient warriors animated as undead. Since they are actually a skeleton, foods and potions can't affect them. Thier skills are weathering, also casting a spells except ice magic and necromancy. However, they can use negative energy to infuse their melee attacks, and enchant weapon by cursing them in price for memory."<br>
 > "와이트들은 언데드로 일으켜 세워진 고대의 전사이다. 사실상 해골에 가까운 탓에, 음식과 물약은 이들에게 영향을 줄 수 없다. 이들의 기술은 세월에 풍화되었으며, 냉기 마법과 강령술을 제외하면 주문 시전에 있어서도 마찬가지이다. 그러나, 이들은 근접 공격에 음에너지를 흘려보낼 수 있으며, 기억을 대가로 무기를 저주하여 강화할 수 있다."
