@@ -69,7 +69,7 @@ by transmuting a potion or other essence, and cause useful effects when infused.
 * ![wyrm_viriditas](https://user-images.githubusercontent.com/63277765/88572490-2f842b80-d07a-11ea-810f-66b39781c9f7.png) **비리디타스 Viriditas:** 4-6 신앙, 다량의 만복도, 그리고 물약 한 병 또는 다른 정수 한 병을 소모하여, 복원의 정수 '비리디타스'로 변성시킵니다.
   * ![i-viriditas](https://user-images.githubusercontent.com/63277765/88572587-5a6e7f80-d07a-11ea-89c9-b7a11d39fcc2.png) 마시면 능력치 회복과 함께 치료 효과를 받습니다.
   * **증산**시키면 치유 구름을 일으킵니다.
-  * **주입**하면 대상은 아주 짧은 시간동안 플레이어를 **공격**하면 피해를 주는 대신 동일한 값으로 치유해줍니다.
+  * **주입**하면 대상은 아주 짧은 시간동안 플레이어에게 평타나 주문으로 피해를 주는 대신 동일한 값으로 치유해줍니다. 드레인을 비롯한 부가효과는 그대로 적용됩니다.
     * 오직 적대적인 대상에게만 주입할 수 있습니다.
 
 <br>
