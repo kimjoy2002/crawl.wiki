@@ -50,7 +50,8 @@ from death briefly.<br>
 
 ### 2성: 주동자(Ringleader)
 ![](https://github.com/youredoomed/the_legion_from_beyond/blob/d2b358dce01bc87ad293f775894b1842a1084f10/crawl-ref/source/rltiles/effect/cloud_mana0.png?raw=true) **마력 정수**: 패시브. 우호적인 소환수가 죽거나, 송환되거나, 지속시간이 끝나서 사라질 때 `random2(소환수 HD) + (소환술/9) >= 10`의 확률로 5~10턴 동안 지속되는 **마력 정수**의 구름(magical essence cloud)를 남깁니다. 플레이어가 직접 움직이거나, 우호적인 소환수는 마력 정수의 구름을 흡수할 수 있습니다. 이렇게 흡수된 마력 정수는 플레이어의 **MP**를 **1 + random2(소환술/9)**만큼 회복시켜줍니다.
-  * 마력 정수의 구름은 still wind 주문의 영향으로 소멸하지 않습니다.
+* 마력 정수의 구름은 still wind 주문의 영향으로 소멸하지 않습니다.
+* 지니는 마력 정수로부터 별다른 손해 없이 EP를 회복합니다.
 
 <br>
 
