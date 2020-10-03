@@ -94,15 +94,7 @@
 |:--|
 |Power, **Memoirs of the virtuoso**|
 |5레벨 독/파괴|
-|사거리 안의 몹 하나에게 **독(40%) + 물리(60%)** 피해<br>**피해량**: 9 + random2(3 + div_rand_round(스펠파워, 4))<br>**스마이트**, 스펠파워에 비례하여 사거리 증가(**3-6**)|
-
-<br>
-
-|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/poison/poison_gland.png?raw=true) **독선(Poison Gland)**|
-|:--|
-|Enchantment, **Memoirs of the virtuoso**|
-|5레벨 독/부여|
-|근접공격 성공시 몹의 독 저항을 **하나씩 감쇄**시킴<br>**지속시간**: 10 + roll_dice(2, power/2), 최대 100턴|
+|사거리 안의 몹 하나에게 **독+물리** 복합 피해를 주고 **조이기** 효과를 부과함<br>**피해량**: 9 + random2(3 + div_rand_round(스펠파워, 4)), 독 40% + 물리 60%<br>**스마이트**, 스펠파워에 비례하여 사거리 증가(**3-6**)|
 
 <br>
 
@@ -153,10 +145,19 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/flame_strike.png?raw=true) **불꽃 강타(Flame Strike)**|
 |:--|
-|War Chants|
+|War Chants, **Tome of Valor**|
 |4레벨 화염/부여|
 |근접공격할 때마다 MP를 소모하여 **부채꼴 범위의 화염 폭발** 발생<br>소모되는 MP량은 **공격 속도와 최대 MP**에 따라 결정됨<br>폭발 피해량은 **근접공격 피해량**에 따라 결정됨<br>**지속시간**: 8 + roll_dice(2, 스펠파워), 최대 100턴|
-|효과가 끝나거나, MP가 소진되면 30-50턴간 **과열**(Overheat)되어 **MP 재생 불가**<br>라바 오크가 시전하면 즉시 온도를 최대치로 높임|
+|효과가 끝나거나, MP가 소진되면 **과열**(Overheat)되어 **MP 재생 불가**<br>과열 지속시간: 30-50턴<br>라바 오크가 시전하면 즉시 온도를 최대치로 높임|
+
+<br>
+
+|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/flame_strike.png?raw=true) **불꽃 강타(Flame Strike)**|
+|:--|
+|Battle, **Tome of Valor**|
+|5레벨 부여|
+|시전 당시의 **최대 체력의 절반**에 해당하는 수치만큼 **방어막**을 생성함<br>방어막은 이미 중독된 독 피해와 Flay, Torment를 제외한 **모든 피해를 흡수함**<br>방어막이 유지되는 동안 **마법 면역과 구름 면역**을 얻음<br>방어막으로 흡수한 속성 피해는 상호작용을 발생시키지 않음<br>**지속시간**: 15 + random2avg(스펠파워/2, 2) + (random2(스펠파워) / 10), 최소 15턴|
+|**지속시간이 끝나기 전에 방어막이 깨질 경우, 3-5턴동안 기절함(Stunned)**<br>기절하는 순간 **공간이동까지 봉인됨**|
 
 <br>
 
@@ -171,7 +172,7 @@
 
 |![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/haste.png?raw=true) **가속(Haste)**|
 |:--|
-|Enchantments|
+|Enchantments, **Tome of Valor**|
 |7레벨 부여|
 |잠시동안 행동속도가 **33% 빨라짐**<br>**지속시간**: 40 + stepdown(스펠파워 * BASELINE_DELAY, 70)<br>효과가 끝나기 전에 시전해도 최대 **40턴까지만 연장 가능**|
 
