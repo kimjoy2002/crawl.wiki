@@ -31,7 +31,8 @@ span between life and artificial construct.<br>
   - 14레벨이 되면 적응 또는 개화를 선택할 수 있다.
   - ![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/abilities/blossom.png?raw=true)![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/player/base/homunculus_blossom.png?raw=true) **개화 Blossom** - **_마침내 진정한 생명으로 거듭난다._**
     - 단검~비무장+0, 기도술+1
-    - 돌연변이를 정상적으로 받게 됨
+    - 전투술과 주문시전술이 교차수련됨
+    - 돌연변이를 정상적으로 적용받게 됨
     - 베오그, 트로그를 제외한 모든 신앙 제한이 없어짐
     - 근접 공격으로 불안정함을 줄일 때 주는 피해가 2배로 증가
     - 체력 재생 1
