@@ -152,21 +152,12 @@
 
 <br>
 
-|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/enchantment/flame_strike.png?raw=true) **불꽃 강타(Flame Strike)**|
+|![](https://github.com/kimjoy2002/crawl/blob/8836dc8cda66b216c67806285e3dbb79bd122bb4/crawl-ref/source/rltiles/gui/spells/enchantment/barrier.png?raw=true) **밀폐 방어막(Hermetic Barrier)**|
 |:--|
 |Battle, **Tome of Valor**|
 |5레벨 부여|
 |시전 당시의 **최대 체력의 절반**에 해당하는 수치만큼 **방어막**을 생성함<br>방어막은 이미 중독된 독 피해와 Flay, Torment를 제외한 **모든 피해를 흡수함**<br>방어막이 유지되는 동안 **마법 면역과 구름 면역**을 얻음<br>방어막으로 흡수한 속성 피해는 상호작용을 발생시키지 않음<br>**지속시간**: 15 + random2avg(스펠파워/2, 2) + (random2(스펠파워) / 10), 최소 15턴|
-|**지속시간이 끝나기 전에 방어막이 깨질 경우, 3-5턴동안 기절함(Stunned)**<br>기절하는 순간 **공간이동까지 봉인됨**|
-
-<br>
-
-|![](https://github.com/kimjoy2002/crawl/blob/master/crawl-ref/source/rltiles/gui/spells/summoning/summon_elemental.png?raw=true) **원소 소환(Summon Elemental)**|
-|:--|
-|(책)|
-|6레벨 소환/변이|
-|지정한 위치의 환경에 따라 화염/냉기/대기/대지 정령 소환<br>**적대적으로 소환될 수 있음**<br>**지속시간**: min(2 + (random2(스펠파워) / 5), 6)|
-|대기 정령은 Vortex 주문 탓에 밸런스 상 우호적으로 소환될 확률이 약간 낮음|
+|**지속시간이 끝나기 전에 방어막이 깨질 경우, 3-5턴동안 기절함(Stunned)**<br>공간이동 효과를 받았더라도, 기절하는 순간 **공간이동까지 봉인됨**|
 
 <br>
 
@@ -175,6 +166,25 @@
 |Enchantments, **Tome of Valor**|
 |7레벨 부여|
 |잠시동안 행동속도가 **33% 빨라짐**<br>**지속시간**: 40 + stepdown(스펠파워 * BASELINE_DELAY, 70)<br>효과가 끝나기 전에 시전해도 최대 **40턴까지만 연장 가능**|
+
+<br>
+
+|![](https://user-images.githubusercontent.com/70068816/93292144-cb7f1780-f81f-11ea-94d2-858f0a15ec30.png) **활기찬 덩어리 소환(Summon Lively Mass)**|
+|:--|
+|How To Aid your minions|
+|6레벨 소환/부여|
+|2칸 범위의 **치유의 아우라**(Aura of Healing)을 시전하는 **활기찬 덩어리**를 소환함<br>치유의 아우라는 턴당 범위 안의 모든 아군 **몹**의 체력을 10씩 회복시켜줌<br>활기찬 덩어리는 치유의 아우라를 유지하는 동안 **빠르게 체력을 소모함**<br>활기찬 덩어리에겐 아무런 공격능력이 없음|
+|**진에게 혼돈스러운 것으로 여겨짐**|
+|최대 소환 제한: 1|
+
+<br>
+
+|![](https://user-images.githubusercontent.com/70068816/91654247-302d3900-eae2-11ea-81a0-1492294c9dc5.png) **두건 악귀 소환(Summon Hooded Malice)**|
+|:--|
+|How To Aid your minions|
+|6레벨 소환/강령|
+|사거리 7칸의 **악의의 공물**(Malign Offering)을 시전하는 **두건 악귀**를 소환함<br>악의의 공물는 음에너지 피해, 준 피해의 일부만큼 **살아있는 아군**의 체력을 회복시켜줌<br>플레이어가 살아있다면 같이 체력 회복을 받지만 최대 **10**으로 회복량이 제한됨|
+|최대 소환 제한: 1|
 
 <br>
 
