@@ -45,6 +45,7 @@ by transmuting a potion or other essence, and cause useful effects when infused.
   * **증산**시키면 미아즈마 구름을 일으킵니다.
   * **주입**하면 대상은 지속적으로 미아즈마 구름에 휩싸이며, 움직이는 경로에도 미아즈마 구름을 남깁니다.
     * 미아즈마에 면역인 대상에게도 정상적으로 적용됩니다.
+* 추출: 시체에서 물약을 얻어낼 수 있다 (1마나)
 
 <br>
 
@@ -54,6 +55,7 @@ by transmuting a potion or other essence, and cause useful effects when infused.
   * **증산**시키면 화염 구름을 일으킵니다.
   * **주입**하면 대상에게 디스펠 가능한 효과가 지속중일 때, 대상은 50% 확률로 행동에 실패합니다.
     * 오직 디스펠 가능한 효과를 지닌 대상에게만 주입할 수 있습니다.
+* 증산: 물약을 던져서 구름을 만들어낼 수 있다. 마법 증산과 동일 (2마나)
 
 <br>
 
