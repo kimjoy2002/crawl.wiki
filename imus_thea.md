@@ -9,12 +9,14 @@
 > _"Look in the mirror... Then mirror looks at you."<br>_
 > _"거울 속을 들여다보거라... 그리하면 거울도 너를 들여다볼지니."_
 
-> Imus Thea will punish its old followers from countless parallel realms.
-The betrayers will be encountered with theirself from mirror,
-with same equipment and spells as them, and will be nailed to the point
-where they couldn't run away by overlapping the world around them.
+> As a god of illusory reality, Imus Thea rules a reflection, refraction, diffraction,
+and dispersion of presences and the powers ramify the world to uncountably many
+illusory realms. As a result, the followers will reflect, bend and spray projectiles
+and the enemy's fire, even if magical beams of breath of dragons. Followers can blind
+enemies by prismatic prism, and call out their avatar from the illusory beyond.
+However, they will be fragile as a mirror or lens. 
 <br>
-> 거울의 신으로서, 이머스 테하는 무수히 굴절되고 회절되고 분산되는 평행 세계를 다스린다. 거울의 신을 섬기겠노라고 맹세한 자들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되지만, 마법 광선부터 용의 숨결에 이르기까지 적의 사격을 거울처럼 반사할 수 있게 된다. 이러한 거울의 위상에 깊이 발을 들일수록, 그들은 분광성 프리즘으로 적들을 눈부시게 하고, 거울로부터 또다른 자신을 불러낼 수 있게 된다.
+> 번역 추후 추가 예정
 <br>
 
 ## 권능
@@ -27,7 +29,7 @@ lose accuracy when using two-handed weapons. Nevertheless, followers will be abl
 to conjure the prismatic prism blinding enemies, and diffract themselves to make 
 the duplicated illusion.
 <br>
-> 이머스 테하의 추종자들은 마법 광선을 비롯한 모든 종류의 투사체를 반사할 수 있다. 대신, 이머스 테하는 숭배자들로 하여금 자신의 거울이 되어 더 넓은 세상을 투영하기를 원한다. 그럴수록 거울의 신이 다스리는 영역이 넓어지기 때문이다. 만약 숭배자들이 거울의 위상을 받아들인다면, 그들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되어 중갑과 방패의 무게를 견딜 수 없어지고, 양손무기처럼 무거운 무기를 휘두를 때 명중률을 조금 잃게 된다. 그럼에도 거울의 위상을 받아들인 자는, 분광성 프리즘으로 적들을 눈부시게 만들 수 있으며, 그들 스스로를 두 조각으로 깨뜨려 복제할 수 있다.
+> 번역 추후 추가 예정
 
 * 이머스 테하의 신앙은 **탐험**을 통해 얻을 수 있습니다.
 
@@ -84,13 +86,13 @@ the duplicated illusion.
 > _"너 스스로를 반성해보거라!"_
 
 > Imus Thea will punish its old followers from countless parallel realms.
-The betrayer of mirror-god will be encountered with their self from mirror,
+The betrayers will be encountered with theirself from mirror,
 with same equipment and spells as them, and will be nailed to the point
 where they couldn't run away by overlapping the world around them.<br>
-> 이머스 테하는 감히 무수한 거울 속의 평행 세계를 저버린 옛 추종자를 징벌할 것이다. 거울의 신을 배신한 자들은 자신과 똑같은 장비와 주문을 지닌 채 거울로부터 나타난 자기자신을 마주치게 된다. 또한, 이머스 테하는 그들 주변의 세계를 겹쳐 그들이 공간이동으로 도망칠 수 없도록 못박아둘 것이다.
+> 번역 추후 추가 예정
 
 * 플레이어의 레벨에 비례하여 -Tele 효과. 최소 50턴에서 최대 200턴.
-* 플레이어와 동일한 레벨, 장비, 주문을 지닌 거울상이 생성됩니다.
+* 플레이어와 동일한 레벨, 장비, 주문을 지닌 적대적 거울상이 생성됩니다.
 
 ## 기타
 * 무기와 투척을 사용할 수 없는 펠리드와 히드라는 대부분의 권능이 의미가 없기때문에 입교가 제한됩니다.
