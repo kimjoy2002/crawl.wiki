@@ -2,7 +2,8 @@
 
 |![ezgif-5-6f0baab49e08](https://user-images.githubusercontent.com/63277765/90541532-c34ea080-e1bd-11ea-93d3-f48573e3d0ab.gif)|
 |:-:|
-|거울의 신, 굴절시키는 자 **이머스 테하**|
+|환상 현실의 신, 환영의 **이머스 테하**|
+|**Imus thea** the phantasmatic, god of illusory reality|
 |**중립, 기도술 기반**|
 
 > _"Look in the mirror... Then mirror looks at you."<br>_
