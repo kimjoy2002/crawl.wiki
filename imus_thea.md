@@ -8,22 +8,23 @@
 > _"Look in the mirror... Then mirror looks at you."<br>_
 > _"거울 속을 들여다보거라... 그리하면 거울도 너를 들여다볼지니."_
 
-> As a god of mirror, Imus Thea rules all refraction, diffraction, and dispersion
-of countless parallel realms. Those who swear to be a servant of mirror-god, will
-become as fragile as a mirror, but also can reflect the enemy's fire, even if
-magical beams of breath of dragons. If these mirror-like aspect develops, they
-can blind enemies with prismatic prism, and call out another self from mirror.<br>
+> Imus Thea will punish its old followers from countless parallel realms.
+The betrayers will be encountered with theirself from mirror,
+with same equipment and spells as them, and will be nailed to the point
+where they couldn't run away by overlapping the world around them.
+<br>
 > 거울의 신으로서, 이머스 테하는 무수히 굴절되고 회절되고 분산되는 평행 세계를 다스린다. 거울의 신을 섬기겠노라고 맹세한 자들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되지만, 마법 광선부터 용의 숨결에 이르기까지 적의 사격을 거울처럼 반사할 수 있게 된다. 이러한 거울의 위상에 깊이 발을 들일수록, 그들은 분광성 프리즘으로 적들을 눈부시게 하고, 거울로부터 또다른 자신을 불러낼 수 있게 된다.
 <br>
 
 ## 권능
-> Followers of Imus Thea can reflect all kinds of upcoming missiles, including
-magical beams. Instead, Imus Thea demands worshippers become mirror, and project
-more wider world, because those projections make domain of mirror-god more wider.
-If they accept the aspect of mirror, their bodies become fragile and unable to
-wear heavy armours and any kinds of shields, and lose accuracy when using two-handed
-weapons. Nevertheless, those who accept these will able to blinds enemies with prismatic
-prism, and able to shatter themselves to duplicate themselves.
+> Followers of Imus Thea can reflect all kinds of upcoming projectiles, including
+magical beams. Imus Thea demands worshippers to behave like an optical instruments 
+distorting the reality and project more wider world, because those projections 
+expand illusory realms more wider. Followers' bodies become more fragile, 
+and unable to wear heavy armours and any kinds of shields any longer. They also 
+lose accuracy when using two-handed weapons. Nevertheless, followers will be able 
+to conjure the prismatic prism blinding enemies, and diffract themselves to make 
+the duplicated illusion.
 <br>
 > 이머스 테하의 추종자들은 마법 광선을 비롯한 모든 종류의 투사체를 반사할 수 있다. 대신, 이머스 테하는 숭배자들로 하여금 자신의 거울이 되어 더 넓은 세상을 투영하기를 원한다. 그럴수록 거울의 신이 다스리는 영역이 넓어지기 때문이다. 만약 숭배자들이 거울의 위상을 받아들인다면, 그들은 마치 거울처럼 깨지기 쉬운 몸을 갖게 되어 중갑과 방패의 무게를 견딜 수 없어지고, 양손무기처럼 무거운 무기를 휘두를 때 명중률을 조금 잃게 된다. 그럼에도 거울의 위상을 받아들인 자는, 분광성 프리즘으로 적들을 눈부시게 만들 수 있으며, 그들 스스로를 두 조각으로 깨뜨려 복제할 수 있다.
 
