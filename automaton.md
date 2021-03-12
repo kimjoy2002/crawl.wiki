@@ -61,6 +61,13 @@
    - 자동으로 사용하기 어려운 마법들
    - Conjure Flame, Fulminant Prism, Confusing Touch, Apportation, Teleport Other, Passwall, Recall, Fulsome Distillation, Evaporate, Will of Earth, Wall Camoflage, Summon Elemental
 
+- 열기 게이지
+   - 열기는 기본적으로 mp와 동일하고 수치가 0일때 가득 차있는걸로 취급함 (내부적으론 mp를 거꾸로 뒤집은 수치일뿐임)
+   - 오토마톤의 열기 회복 속도는 일반 캐릭터의 1.5배임. (MP리젠 1.5배)
+   - 비전투중일때는 거기에 추가로 현재 열기의 10%씩 열기가 회복됨
+   - 근접, 원거리공격을 시도했을때 + 적에게 데미지를 입었을때 5턴동안 전투상태로 취급함
+   - 광폭화는 순간적으로 열기게이지를 MAX로 만듬. 광폭화 도중엔 열기가 회복되지않음
+
 - 변이&마법오염시 부식
    - 변이에 걸릴때는 부식이 한번 일어남
    - 마법오염이 걸릴떄마다 수치/7000 의 확률로 부식이 한번 일어남. 다만 7000이상일때는 두번이상 발생가능함 (참고로 노랑오염 수치가 5000임)
