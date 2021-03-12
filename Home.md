@@ -18,6 +18,7 @@
   * [멜리아이(신규)](https://github.com/kimjoy2002/crawl/wiki/meliai)
   * [와이트(신규)](https://github.com/kimjoy2002/crawl/wiki/wight)
   * [스파크본(신규)](https://github.com/kimjoy2002/crawl/wiki/sparkborn)
+  * [오토마톤(신규)](https://github.com/kimjoy2002/crawl/wiki/automaton)
 * [직업들](https://github.com/kimjoy2002/crawl/wiki/jobs)
   * 추적자(복구)
   * 용해의 기사(신규)
