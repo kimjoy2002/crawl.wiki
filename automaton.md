@@ -42,9 +42,6 @@
   - 쿨다운 감소의 경우 마법 조건이랑 상관없이 모든 마법의 쿨다운이 감소됨 (탈출용 마법도 근접공격으로 쿨다운이 감소함)
 - 마법별 시전 조건
 
-
-
-
 발동 조건 | 만족하는 마법 
 -- | -- 
 근접 공격시 발동 | 위기상황시 마법과 Portal Projectile 마법을 제외한 마법 
@@ -52,6 +49,19 @@
 위기상황(체력25%이하)시 발동 | Swiftness, Cause Fear, Blink, Passage of Golubria, Dispersal, Disjunction, Summon Butterflies, Controlled Blink, haste(근접 원거리시에도 복합 발동), Hermetic Barrier
 조우시 발동 | invisible(근접, 원거리시에도 복합 발동)
 
+- 마법별 시전 조건 2
+   - 기본적인 데미지 공격은 공격이 닿아야하며 데미지를 줄 수 있어야 발동 가능함
+   - 버프마법은 자기 자신에게 버프가 발동할 수 있어야 함
+   - 디버프마법은 상대에게 통할 수 있어야 하며, 똑같은 디버프가 걸려있지 않아야 함
+   - 소환마법은 소환갯수를 채우면 더 이상 소환하지 않음
+   - 구름을 생성하는 마법은 구름이 타겟의 위치에 없어야 발동함
+   - 어쨌든 사용할만한 조건을 계산해서 발동하도록 되어있음. 대부분 수작업으로 조건을 넣어놔서 혹시 이상하게 동작하는게 있으면 수정 해야함
 
+- 사용 불가 마법
+   - 자동으로 사용하기 어려운 마법들
+   - Conjure Flame, Fulminant Prism, Confusing Touch, Apportation, Teleport Other, Passwall, Recall, Fulsome Distillation, Evaporate, Will of Earth, Wall Camoflage, Summon Elemental
 
-
+- 변이&마법오염시 부식
+   - 변이에 걸릴때는 부식이 한번 일어남
+   - 마법오염이 걸릴떄마다 수치/7000 의 확률로 부식이 한번 일어남. 다만 7000이상일때는 두번이상 발생가능함 (참고로 노랑오염 수치가 5000임)
+   - 이 효과로 걸리는 부식은 부식저항으로 저항할 수 없음
