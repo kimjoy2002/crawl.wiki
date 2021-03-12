@@ -48,7 +48,7 @@
 발동 조건 | 만족하는 마법 
 -- | -- 
 근접 공격시 발동 | 위기상황시 마법과 Portal Projectile 마법을 제외한 마법 
-원거리 공격시 발동 | 위기상황시 마법과 일부 근접공격 버프 마법(Infusion, Spectral Weapon, Excruciating Wounds, Flame Strike)을 제외한 마법
+원거리 공격시 발동 | 위기상황시 마법과 일부 근접공격 버프 마법(Infusion, Spectral Weapon, Excruciating Wounds, Flame Strike)과 근접 전용 변이마법(Beastly appendage, blade hands, dragon form, hydra form, ice form, spider form, eldritch form) 제외한 마법
 위기상황(체력25%이하)시 발동 | Swiftness, Cause Fear, Blink, Passage of Golubria, Dispersal, Disjunction, Summon Butterflies, Controlled Blink, haste(근접 원거리시에도 복합 발동), Hermetic Barrier
 조우시 발동 | invisible(근접, 원거리시에도 복합 발동)
 
